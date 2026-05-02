@@ -1,0 +1,104 @@
+/* 🌈 Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+}
+
+/* 🧊 Glass Container */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  color: white;
+}
+
+/* 🏆 Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* 🎮 Level Card */
+.level-card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* 🎮 Progress Bar */
+.progress-bar {
+  height: 10px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #00ffcc;
+  transition: 0.4s;
+}
+
+/* 📥 Input */
+input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* ✨ Button */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 5px;
+
+  background: linear-gradient(45deg, #00ffcc, #00c3ff);
+  color: black;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* 📦 Habit Card */
+.habit-card {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 15px;
+
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.habit-card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* 🔥 Streak */
+.habit-card p {
+  color: #ffd700;
+}
+
+/* ❌ Delete button */
+.habit-card button:last-child {
+  background: #ff4d4d;
+  color: white;
+}
